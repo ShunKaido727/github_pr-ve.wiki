@@ -9,7 +9,7 @@ Disse Funksjonene er _ikke_ i den nyeste versjonen
 * gratis brownies
 
 ## Installasjon og oppstart
-1. klod kildekoden fra GitHub.
+1. klon kildekoden fra GitHub.
 2. Installer nødvendige avhengigheter.
 3. Kjør skriptet i terminalen.
 
